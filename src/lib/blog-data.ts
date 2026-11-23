@@ -13,6 +13,48 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "discovery-requests-without-clinical-input-miss-critical-medical-records",
+    title: "Discovery Requests Without Clinical Input Miss Critical Medical Records",
+    excerpt: "Generic record requests return incomplete files. Clinical expertise identifies which records exist and where to find them.",
+    content: `
+**You Get What You Ask For**
+
+Your standard discovery request asks for medical records, billing statements, and discharge summaries. The defense sends a stack of papers. You assume you received everything. You did not. I have reviewed thousands of cases where attorneys litigated for months without the records needed to prove liability or damages. The missing documents existed the entire time. Your request did not name them specifically enough, so defense counsel had no obligation to produce them.
+
+**Hospitals Generate Dozens of Record Types Most Attorneys Never Request**
+
+A patient admitted for three days generates more than the chart you received. Medication administration records show exactly when nursing staff gave or withheld medications, with nurse initials and timestamps. Code blue records document resuscitation efforts with minute-by-minute interventions. Fetal monitoring strips in obstetric cases provide continuous tracings of fetal heart rate and uterine contractions. Incident reports, risk management reviews, peer review documents, and credentialing files reveal prior complaints and patterns. Your generic request for "all medical records" does not compel production of these specialized documents. You must name them.
+
+**Long-Term Care Facilities Hide Problems in Records You Never Requested**
+
+Nursing home cases require different discovery than hospital cases. The care plan shows what interventions staff should have provided daily. Minimum data set assessments document decline in function every 90 days. Wound measurements track pressure ulcer progression. Nutritional assessments reveal weight loss and dehydration. Activity logs prove understaffing. Pharmacy consultant reports identify medication errors. I have seen defense teams withhold these records until specifically requested by name. Some facilities claim certain documents do not exist. They do. Your legal nurse consultant knows the federal regulations requiring these records and where facilities store them.
+
+**Outpatient Records Scatter Across Multiple Locations and Formats**
+
+Your client saw an orthopedist six times before surgery. You requested records from the orthopedic practice. You received office visit notes. You did not receive the MRI report stored at the imaging center, the physical therapy notes from a separate PT clinic, the injection procedure records filed in a different database, or the phone triage logs showing your client called twice with complications. Each entity maintains separate records. Each requires a separate request with specific language about which documents to produce. Insurance companies hold claims data showing which providers your client saw and when. This guides additional discovery.
+
+**Timing Your Requests Requires Clinical Knowledge of Healthcare Documentation**
+
+Quality assurance reviews happen 30 to 90 days after adverse events. Peer review committees meet monthly or quarterly. Root cause analyses take weeks to complete. If you request these records immediately after an incident, the facility truthfully responds they do not exist yet. You must know when healthcare entities create specific documents and time your discovery accordingly. Mortality and morbidity conference minutes discussing your case get generated weeks after the death. Infection control reports tracking surgical site infections come from retrospective database queries. Requesting these records too early or too late means you never get them.
+
+**Electronic Health Records Contain Data Your Paper Copies Omit**
+
+The printed chart defense sent you represents a fraction of the electronic health record. EHR audit logs show who accessed the chart, when they accessed it, and what changes they made. These logs reveal late entries, deleted entries, and chart access by staff not involved in patient care. Metadata shows the actual date and time staff entered information versus the date staff backdated their notes to cover gaps. Order sets show default protocols the physician clicked without customizing to your client's needs. Alert override logs prove staff ignored system warnings about drug interactions or allergies. You will not receive this electronic data unless you specifically demand it in discovery.
+
+**Clinical Expertise Prevents Defense From Claiming Records Do Not Exist**
+
+Defense counsel responds your record request seeks documents the hospital does not maintain. Your legal nurse consultant knows this is false. Joint Commission accreditation requires specific documentation. Medicare Conditions of Participation mandate certain records. State health department regulations compel facilities to maintain infection logs, incident reports, and staffing records for defined periods. When you name these regulations in your discovery request and cite the retention requirements, defense cannot claim the records disappeared. I have watched attorneys compel production of previously "nonexistent" records by citing the specific regulatory requirement creating them.
+
+Frontline Legal Nurse Consulting reviews medical records for attorneys who refuse to leave money on the table. Call (928) 223-4233 or visit frontlinelegalnurse.com.
+    `.trim(),
+    date: "2026-11-23",
+    author: "Wylie Stevens, BSN, RN",
+    category: "Case Strategy",
+    readTime: "4 min read",
+    metaDescription: "Discovery requests for medical records require clinical input to be comprehensive. Learn which critical documents attorneys typically miss.",
+    keywords: ["medical records discovery","legal nurse consulting","discovery requests","medical record review","medical malpractice discovery","healthcare documentation"],
+  },
+  {
     slug: "why-reviewing-records-before-the-expert-witness-saves-thousands-in-expert-fees",
     title: "Why Reviewing Records Before the Expert Witness Saves Thousands in Expert Fees",
     excerpt: "Medical record review before engaging experts prevents wasted fees on unwinnable cases and focuses expert time on viable claims.",
