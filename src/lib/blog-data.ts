@@ -13,6 +13,48 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "medical-literature-proves-deviation-from-standard-of-care",
+    title: "Medical Literature Proves Deviation From Standard of Care",
+    excerpt: "Medical literature establishes what clinicians knew and when they knew it. Here's how to use it in your case.",
+    content: `
+**Medical Literature Establishes What Clinicians Knew and When**
+
+Your defense expert claims the physician followed accepted practice. Your plaintiff expert says the opposite. Medical literature published before the incident breaks the tie. I've used peer-reviewed journals, clinical practice guidelines, and FDA warnings to prove what every reasonable clinician should have known at the time of the alleged negligence. The literature pins down the standard of care to a specific date. Your defendant knew or should have known because the information existed in black and white.
+
+**Clinical Practice Guidelines Carry Weight Judges Understand**
+
+American College of Obstetricians and Gynecologists bulletins, American Heart Association protocols, and Centers for Disease Control recommendations tell clinicians exactly what to do. I've reviewed obstetric cases where ACOG bulletins published two years before delivery spelled out fetal monitoring requirements the defendant ignored. The defendant's expert testified the monitoring was optional. I handed you the ACOG bulletin. Cross-examination took twelve minutes. These guidelines don't represent the standard of care in every jurisdiction, but they establish a national baseline your expert builds on.
+
+**Package Inserts and FDA Communications Document Required Knowledge**
+
+Every physician who prescribes medication has constructive knowledge of the package insert. I pulled package inserts for cases involving Stevens-Johnson syndrome, serotonin syndrome, and drug interactions the prescriber missed. The insert warned about the exact complication your client suffered. FDA MedWatch alerts and Dear Healthcare Provider letters put every clinician on notice. I've used black box warnings added three months before the incident to show the defendant had time to adjust prescribing habits. The defense will argue physicians don't read every update. The literature proves they should have.
+
+**Peer-Reviewed Journal Articles Show Accepted Diagnostic Methods**
+
+Your client had stroke symptoms the emergency physician missed. PubMed searches pull dozens of articles published before the ED visit describing the NIH Stroke Scale and FAST criteria. I've handed attorneys stacks of neurology journal articles showing the standard neurological exam for suspected stroke. The ED physician documented a two-minute assessment and discharged your client. The literature shows what a thorough assessment looks like. Your neurologist expert testifies to it. The journal articles back up every word.
+
+**Textbooks Establish Foundational Medical Knowledge**
+
+I've used Harrison's Principles of Internal Medicine, Williams Obstetrics, and Campbell's Operative Orthopaedics to establish basic medical facts defendants dispute. These texts represent core knowledge taught in medical schools and residency programs. Your orthopedic surgeon defendant claims he didn't know the complication rate for the procedure. The textbook he studied in residency lists the rate at 8%. I've matched textbook editions to the year the defendant completed training. His medical school library had the book. He sat for boards covering the material. He knew.
+
+**Medical Literature Searches Require Precision and Date Restrictions**
+
+You need literature published before the incident. Post-incident studies don't prove what clinicians knew at the time. I restrict PubMed and Cochrane Library searches to publication dates preceding your case by at least six months. This gives clinicians time to read and incorporate new evidence. I've seen defense experts cite articles published two years after the malpractice. Cross-examination destroys their credibility. I pull the original studies the defendant should have read. I verify publication dates. I check whether the defendant's hospital library carried the journal. Your expert witness needs this documentation before deposition.
+
+**Specialty Society Position Statements Define Community Standards**
+
+The American Academy of Pediatrics, American College of Cardiology, and American Society of Anesthesiologists publish position statements on controversial practices. I've used these statements in cases where the defendant claims the medical community was divided on the issue. The position statement shows the specialty society took a clear stance two years before your case. The defendant belongs to the society. The society journal arrived at his office quarterly. The position statement appeared on the society website. Your defendant had access and notice.
+
+Frontline Legal Nurse Consulting reviews medical records for attorneys who refuse to leave money on the table. Call (928) 223-4233 or visit frontlinelegalnurse.com.
+    `.trim(),
+    date: "2026-11-24",
+    author: "Wylie Stevens, BSN, RN",
+    category: "Case Strategy",
+    readTime: "4 min read",
+    metaDescription: "Medical literature proves standard of care deviation. Learn how to use journals, guidelines, and FDA warnings in medical malpractice cases.",
+    keywords: ["standard of care","medical literature","medical malpractice","clinical practice guidelines","expert witness","deviation from standard of care"],
+  },
+  {
     slug: "discovery-requests-without-clinical-input-miss-critical-medical-records",
     title: "Discovery Requests Without Clinical Input Miss Critical Medical Records",
     excerpt: "Generic record requests return incomplete files. Clinical expertise identifies which records exist and where to find them.",
