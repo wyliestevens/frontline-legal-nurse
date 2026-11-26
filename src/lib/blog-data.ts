@@ -13,6 +13,46 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "how-case-chronologies-expose-inconsistencies-in-defendant-physician-testimony",
+    title: "How Case Chronologies Expose Inconsistencies in Defendant Physician Testimony",
+    excerpt: "A properly built chronology turns deposition transcripts into cross-examination ammunition by tracking what the physician said against what the records show.",
+    content: `
+I have watched attorneys demolish defense experts at trial using nothing more than a solid chronology and the defendant's own deposition transcript. The physician sits there, confident in their narrative, while you walk them through timestamped entries proving they contradict themselves. The chronology does the heavy lifting. You just read the dates.
+
+**Pin Down Exact Times the Physician Claims They Acted**
+
+Defendant physicians love vague testimony. They say they "assessed the patient" or "monitored closely" without committing to specific times. Your chronology forces precision. When the physician testifies they evaluated the patient at 1400 hours, your chronology shows the nursing notes place them in a different unit at 1355 and 1420. The physician testifies they ordered a chest X-ray "immediately" after auscultating decreased breath sounds. Your chronology shows a four-hour gap between the documented physical exam at 0930 and the radiology order timestamped at 1342. You build these traps during deposition by asking for exact times, then matching those times against every timestamped entry in the record.
+
+**Map Every Documentation Entry to Physical Location**
+
+Medical records contain geographic data most attorneys miss. Progress notes include unit names. Medication administration records show which nursing station dispensed the drug. Procedure notes list room numbers. I reviewed a birth injury case where the obstetrician testified he remained at bedside monitoring a Category II fetal heart tracing from 2200 to 2315. The chronology showed his electronic signature on a progress note for a different patient on a different floor at 2237. It showed his badge access to the physician parking garage at 2305. The chronology placed him everywhere except where he claimed to be during the critical window when the fetal tracing deteriorated.
+
+**Track What the Physician Saw Versus What They Documented**
+
+Physicians reconstruct their knowledge at deposition based on what they think they must have known. Your chronology shows what they documented knowing at each point in time. The defendant testifies they were aware of the rising white blood cell count and ordered broad-spectrum antibiotics. Your chronology shows the CBC resulted at 1545. The antibiotic order appears at 0820 the next morning. No progress note mentions the lab value until after the patient coded. You have three separate timeline points: when the data became available, when the physician accessed the chart, and when they acted. The gaps between these points destroy their narrative of appropriate monitoring.
+
+**Cross-Reference Verbal Orders Against Actual Documentation**
+
+Defendants claim they gave verbal orders the nurses failed to execute. Your chronology proves or disproves this claim. I worked a case where the surgeon testified he verbally ordered a vascular surgery consult at 0600 during morning rounds. The chronology showed no nursing note documenting a verbal order. No page to vascular surgery in the telecommunications log. No consult request in the system until 1520, after the patient's leg became pulseless. The chronology included the nursing shift report showing which nurses were assigned to the patient during the timeframe the surgeon claimed he gave the order. You depose those nurses. They contradict his timeline.
+
+**Use the Chronology to Establish What Information Existed Before Each Decision**
+
+Physicians justify their decisions using information they learned later. The chronology stops this. You build a vertical line at each decision point showing only the information documented before that moment. The emergency physician testifies the EKG showed no acute changes, so they discharged the chest pain patient. Your chronology shows the troponin resulted 22 minutes before discharge. The physician never documented reviewing it. The chronology proves the information existed. Their documentation proves they ignored it. You put the chronology on a poster board. You walk the jury through what the physician knew, when they knew it, and what they did with it.
+
+**Compare Multiple Depositions Against the Same Timeline**
+
+Multiple defendants construct separate narratives. The chronology reveals where those narratives conflict. The attending physician testifies he discussed the abnormal CT findings with the radiologist at 1600. The radiologist testifies they never spoke until the next day. Your chronology shows the radiology report finalized at 1547 with no addendum. It shows the attending's first progress note mentioning the CT at 0735 the following morning. It shows the patient's deterioration overnight. You put both deposition transcripts side by side with the chronology in the middle. The inconsistencies write your cross-examination.
+
+Frontline Legal Nurse Consulting reviews medical records for attorneys who refuse to leave money on the table. Call (928) 223-4233 or visit frontlinelegalnurse.com.
+    `.trim(),
+    date: "2026-11-26",
+    author: "Wylie Stevens, BSN, RN",
+    category: "Case Strategy",
+    readTime: "4 min read",
+    metaDescription: "Case chronologies expose inconsistencies in physician testimony by tracking exact times, locations, and documentation against deposition claims.",
+    keywords: ["case chronology","physician testimony","medical malpractice","deposition preparation","medical records review","expert witness cross examination"],
+  },
+  {
     slug: "medical-literature-proves-deviation-from-standard-of-care-in-court",
     title: "Medical Literature Proves Deviation From Standard of Care in Court",
     excerpt: "Published clinical guidelines and peer-reviewed studies establish what your expert should have done differently.",
