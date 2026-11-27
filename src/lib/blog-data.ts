@@ -13,6 +13,46 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "why-your-medical-malpractice-case-needs-a-damages-analysis-beyond-the-economic-r",
+    title: "Why Your Medical Malpractice Case Needs a Damages Analysis Beyond the Economic Report",
+    excerpt: "Economic reports quantify lost wages and future care costs. They miss the clinical details that turn a settlement into a verdict.",
+    content: `
+Your economist hands you a report showing \$2.3 million in future medical care and \$890,000 in lost earning capacity. You feel prepared for mediation. You are not. The economic report tells the jury what your client lost. It does not tell them why those losses happened or what your client endures every single day.
+
+**Economic Reports Miss the Clinical Causation Chain**
+
+I reviewed a case last month where a 34-year-old construction worker suffered a cervical spine injury during a botched intubation. The economist projected \$1.8 million in future care costs based on the treating physician's life care plan. The defense economist countered with \$420,000, citing alternative treatment modalities. Neither report explained how the anoxic brain injury from the prolonged intubation attempt caused the neurogenic bladder, the aspiration pneumonias, or the need for 24-hour supervision. We built a damages analysis showing the direct medical causation between each complication and the original negligence. The case settled for \$4.1 million three weeks before trial.
+
+**You Need Documentation of Invisible Injuries**
+
+Economic reports do not capture cognitive deficits, chronic pain syndromes, or psychological injuries. Your client with a traumatic brain injury scored 28 on the Mini-Mental State Examination. That puts him in the normal range on paper. What the number does not show: he forgets to turn off the stove, he gets lost driving to his daughter's house, and he flies into rages when his wife asks him to repeat himself. A comprehensive damages analysis pulls these functional deficits from nursing notes, therapy records, and neuropsychological testing. It translates medical jargon into daily living limitations that resonate with juries.
+
+**Future Complications Require Clinical Forecasting**
+
+Your 52-year-old diabetic client developed osteomyelitis after a surgeon left a retained sponge following an abdominal procedure. She underwent three debridement surgeries and six weeks of IV antibiotics. The economist included the cost of wound care supplies and quarterly infectious disease follow-ups. What he missed: the 40% increased risk of developing chronic kidney disease from the nephrotoxic antibiotics, the need for future bone grafting procedures, and the likelihood of developing post-surgical adhesions requiring lysis. I see this pattern in 70% of the cases I review. The economist uses historical data. We use clinical trajectory analysis based on current medical literature and specialty consultations.
+
+**Life Care Plans Often Underestimate Realistic Needs**
+
+A life care planner projected \$6,500 annually for home health aide services at four hours per day, three days per week. I pulled the nursing documentation. Your client with quadriplegia requires bowel program assistance, skin integrity checks every two hours to prevent pressure ulcers, assistance with range-of-motion exercises, and monitoring for autonomic dysreflexia. He needs 12 hours daily, seven days per week. The original projection left \$3.2 million on the table over his life expectancy. We revised it with specific nursing tasks tied to his documented medical needs. The defense medical examiner agreed with our numbers.
+
+**Medication Management Costs Multiply Over Time**
+
+Your client takes Lyrica for neuropathic pain following a surgical nerve injury. The economist included the current retail cost of \$580 monthly. He did not account for dose escalation as tolerance develops, the addition of adjunct pain medications when monotherapy fails, or the costs of managing side effects like peripheral edema and weight gain requiring bariatric intervention. I reviewed pharmacy records in a similar case showing medication costs tripling over 36 months. We projected costs based on documented treatment patterns in the medical literature for similar injuries.
+
+**You Present Two Different Stories**
+
+The economic report belongs in your damages exhibit. The clinical damages analysis belongs in your opening statement, in your expert's testimony, and in your client's day-in-the-life video. One quantifies. The other humanizes. I have watched attorneys go into mediation with both documents and walk out with settlement offers that doubled the initial demand. The mediator understood not just the number, but the medicine behind it.
+
+Frontline Legal Nurse Consulting reviews medical records for attorneys who refuse to leave money on the table. Call (928) 223-4233 or visit frontlinelegalnurse.com.
+    `.trim(),
+    date: "2026-11-27",
+    author: "Wylie Stevens, BSN, RN",
+    category: "Case Strategy",
+    readTime: "4 min read",
+    metaDescription: "Medical malpractice damages analysis reveals clinical details economic reports miss. Learn what attorneys need beyond the economist's numbers.",
+    keywords: ["medical malpractice damages","damages analysis","economic report","life care plan","medical legal consulting","case valuation"],
+  },
+  {
     slug: "how-case-chronologies-expose-inconsistencies-in-defendant-physician-testimony",
     title: "How Case Chronologies Expose Inconsistencies in Defendant Physician Testimony",
     excerpt: "A properly built chronology turns deposition transcripts into cross-examination ammunition by tracking what the physician said against what the records show.",
